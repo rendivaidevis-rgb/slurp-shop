@@ -1,9 +1,0 @@
-{
-  "name": "slurp-stock",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Public Fortnite account stock page with private inventory management",
-  "scripts": {
-    "start": "node server.js"
-  }
-}
