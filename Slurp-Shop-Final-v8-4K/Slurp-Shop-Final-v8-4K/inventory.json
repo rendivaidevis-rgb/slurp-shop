@@ -1,0 +1,22 @@
+[
+  {
+    "name": "og",
+    "platform": "PC",
+    "skins": 111,
+    "price": 20,
+    "currency": "USD",
+    "status": "Available",
+    "description": "",
+    "level": "1",
+    "rarity": "1",
+    "emotes": "1",
+    "pickaxes": "1",
+    "gliders": "1",
+    "backblings": "1",
+    "wraps": "1",
+    "images": [],
+    "id": "0e5a22eb-897f-4901-aefc-7522e8c9c1a8",
+    "reference": "",
+    "createdAt": "2026-11-28T10:41:09.829Z"
+  }
+]
